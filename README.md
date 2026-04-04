@@ -1,3 +1,17 @@
+## Клонирование репозитория
+
+Клонируйте проект вместе с submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/etoxto/order-app.git
+```
+
+Если репозиторий уже клонирован без submodules, выполните:
+
+```bash
+git submodule update --init --recursive
+```
+
 ## Запуск
 
 ```bash

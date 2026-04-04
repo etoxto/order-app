@@ -1,0 +1,12 @@
+[submodule "order-common"]
+	path = order-common
+	url = https://github.com/etoxto/order-common.git
+[submodule "order-api"]
+	path = order-api
+	url = https://github.com/etoxto/order-api.git
+[submodule "order-processor"]
+	path = order-processor
+	url = https://github.com/etoxto/order-processor.git
+[submodule "order-gateway"]
+	path = order-gateway
+	url = https://github.com/etoxto/order-gateway.git
