@@ -85,6 +85,8 @@ services:
       - kafka
       - redis
       - postgres
+      - mongo
+      - clickhouse
 
   api-gateway:
     build:
